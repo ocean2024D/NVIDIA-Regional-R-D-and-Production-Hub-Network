@@ -1,5 +1,6 @@
 
 # NVIDIA Regional R&D and Production Hub Network
+> Academic group project (Cisco Packet Tracer). Not affiliated with or endorsed by NVIDIA.
 
 <img width="768" height="512" alt="Floorplan-with guest room" src="https://github.com/user-attachments/assets/9a0f54e0-da8b-49dd-a6fd-bba8f9a9818c" />
 <br>
